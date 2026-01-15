@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Developer Journey Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root {
+    --accent: #ff6bbc;
+    --dark: #ff8dc6;
+    --light: #eea3d5;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--light);
+    color: #333;
+}
+
+/* Layout */
+.wrapper {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+aside {
+    background: var(--dark);
+    color: white;
+    padding: 30px;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+}
+
+aside img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--accent);
+    margin-bottom: 15px;
+    box-shadow: 0 0 18px rgba(255, 107, 188, 0.6);
+}
+
+aside h1 {
+    font-size: 1.5rem;
+}
+
+aside p {
+    font-size: 0.9rem;
+    opacity: 0.8;
+    margin-bottom: 20px;
+}
+
+aside ul {
+    list-style: none;
+}
+
+aside li {
+    margin: 10px 0;
+    font-size: 0.9rem;
+}
+
+/* Main Content */
+main {
+    padding: 40px;
+}
+
+/* Timeline */
+.timeline {
+    position: relative;
+    margin-left: 30px;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 4px;
+    height: 100%;
+    background: var(--accent);
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 40px;
+    position: relative;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    left: -42px;
+    top: 25px;
+    width: 18px;
+    height: 18px;
+    background: var(--accent);
+    border-radius: 50%;
+}
+
+.card h2 {
+    color: var(--accent);
+    margin-bottom: 10px;
+}
+
+.badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.badge {
+    background: var(--accent);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+}
+
+/* Projects */
+.project {
+    border-left: 4px solid var(--accent);
+    padding-left: 15px;
+    margin-top: 15px;
+}
+
+/* Reflection */
+.reflection p {
+    margin-bottom: 10px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .wrapper {
+        grid-template-columns: 1fr;
+    }
+    aside {
+        position: relative;
+        height: auto;
+        text-align: center;
+    }
+    aside img {
+        margin: auto;
+    }
+    .timeline {
+        margin-left: 0;
+    }
+    .timeline::before,
+    .card::before {
+        display: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+<!-- SIDEBAR -->
+<aside>
+    <img src="pic.png" alt="Profile Photo">
+    <h1>Avrille Mae Irish O. Caballero</h1>
+  
+
+    <ul>
+        <li>🎯 Interest: Web Development</li>
+        <li>🏆 Achievement: First Website</li>
+        <li>🚀 Goal: Full-Stack Developer</li>
+    </ul>
+</aside>
+
+<!-- MAIN CONTENT -->
+<main>
+
+<div class="timeline">
+
+    <!-- ABOUT -->
+    <div class="card">
+        <h2>About Me</h2>
+        <p>
+            I am Avrille Mae Irish O. Caballero, 21 years old. I live in Brgy 2. Mamburao Occ. Mindoro
+        </p>
+    </div>
+
+    <!-- SKILLS -->
+    <div class="card">
+        <h2>Skills</h2>
+        <p>Technologies I currently use:</p>
+        <div class="badges">
+            <span class="badge">HTML</span>
+            <span class="badge">CSS</span>
+            <span class="badge">JavaScript</span>
+            <span class="badge">VS Code</span>
+        </div>
+    </div>
+
+    <!-- PROJECTS -->
+    <div class="card">
+        <h2>Projects</h2>
+
+        <div class="project">
+            <h3>Personal Portfolio</h3>
+            <p><strong>Role:</strong> Designer</p>
+            <p><strong>Tech:</strong> HTML, CSS</p>
+        </div>
+
+        <div class="project">
+            <h3>Protype</h3>
+            <p><strong>Role:</strong> Designer</p>
+            <p><strong>Tech:</strong> HTML & CSS</p>
+        </div>
+    </div>
+
+    <!-- REFLECTION -->
+    <div class="card reflection">
+        <h2>Reflection</h2>
+
+        <p><strong>a. What technologies did you use and why?</strong> HTML and CSS for structure and design.</p>
+        <p><strong>b. Which parts of the portfolio were easiest for you?</strong> Writing content.</p>
+        <p><strong>c. Which parts were most challenging?strong> Creating a unique layout.</p>
+        <p><strong>d. What technologies are you most interested in learning?</strong> I want to learn all kinds of technology.</p>
+        <p><strong>e. What kind of applications do you want to build in the future?</strong> Interactive and useful web applications that anyone can use.</p>
+    </div>
+
+</div>
+
+</main>
+
+</div>
+
+</body>
+</html>
